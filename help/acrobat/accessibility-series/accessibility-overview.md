@@ -30,7 +30,7 @@ ht-degree: 0%
 
 # Visão geral da série de acessibilidade
 
-Saiba tudo sobre como criar arquivos PDF acessíveis. Os Tutorials da série variam desde os conceitos básicos para marcar até trabalhar com formulários. Esta série está disponível no [formato de curso](https://experienceleague.adobe.com/en/courses/acr-pdf-accessibility-essentials) no Experience League.
+Saiba tudo sobre como criar arquivos PDF acessíveis. Os Tutorials da série variam desde os conceitos básicos para marcar até trabalhar com formulários. Esta série está disponível no [formato de curso](https://experienceleague.adobe.com/pt-br/courses/acr-pdf-accessibility-essentials) no Experience League.
 
 ## Novidades
 
