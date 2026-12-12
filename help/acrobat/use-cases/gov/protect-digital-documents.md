@@ -19,6 +19,6 @@ ht-degree: 10%
 
 ## Dica #3 - Documentos digitais do Protect (1:23)
 
->[!VIDEO](https://video.tv.adobe.com/v/34510?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509525?captions=por_br&quality=12&learn=on&hidetitle=true)
 
 [Acesse Dica #4 - Trabalhar com formulários e assinaturas](work-with-forms-and-signatures.md)

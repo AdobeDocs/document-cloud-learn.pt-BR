@@ -20,6 +20,6 @@ Crie fluxos de trabalho simples e sem dificuldade para colaborar em documentos.
 
 ## Dica #2 - Colaborar em documentos (2:03)
 
->[!VIDEO](https://video.tv.adobe.com/v/34509?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509495?captions=por_br&quality=12&learn=on&hidetitle=true)
 
 [Acesse Dica #3 - Documentos digitais do Protect](protect-digital-documents.md)

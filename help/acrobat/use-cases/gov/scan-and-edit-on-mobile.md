@@ -20,4 +20,4 @@ Saiba como trabalhar com aplicativos móveis da Adobe Scan e Acrobat Reader para
 
 ## Dica #5 - Digitalizar e editar em dispositivos móveis (1:43)
 
->[!VIDEO](https://video.tv.adobe.com/v/34511?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509489?captions=por_br&quality=12&learn=on&hidetitle=true)

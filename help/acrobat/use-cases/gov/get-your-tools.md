@@ -19,6 +19,6 @@ O primeiro passo para começar a trabalhar de qualquer lugar é obter suas ferra
 
 ## Dica #1 - Obter suas ferramentas (2:59)
 
->[!VIDEO](https://video.tv.adobe.com/v/34290?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509633?captions=por_br&quality=12&learn=on&hidetitle=true)
 
 [Acesse Dica #2 - Colaborar em documentos](collaborate-on-documents.md)

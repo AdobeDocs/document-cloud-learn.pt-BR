@@ -17,4 +17,4 @@ ht-degree: 0%
 
 Saiba como obter e usar as ferramentas do Acrobat e seus aplicativos móveis companheiros para trabalhar de qualquer lugar.
 
->[!VIDEO](https://video.tv.adobe.com/v/34200?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509687?captions=por_br&quality=12&learn=on&hidetitle=true)
