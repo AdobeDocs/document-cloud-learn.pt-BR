@@ -30,7 +30,7 @@ ht-degree: 0%
 
 Use assinaturas eletrônicas e webconferências juntas para reduzir o tempo necessário para solicitar e proteger mandados de juízes.
 
->[!VIDEO](https://video.tv.adobe.com/v/33813?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509543?captions=por_br&quality=12&learn=on&hidetitle=true)
 
 Selecione para baixar ou abrir uma receita de PDF passo a passo para solicitação de garantia remota.
 

@@ -16,7 +16,7 @@ ht-degree: 0%
 
 Ajude os cidadãos a obter a ajuda de que precisam sem ficar alinhados com os formulários de aplicativos digitais que podem ser disponibilizados ao vivo em dias. Saiba como criar um formulário da Web online que pode ser concluído **e** assinado sem impressão ou envio por email.
 
->[!VIDEO](https://video.tv.adobe.com/v/33809?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509552?captions=por_br&quality=12&learn=on&hidetitle=true)
 
 Selecione para baixar ou abrir uma receita de PDF passo a passo para obter assistência para reemprego.
 

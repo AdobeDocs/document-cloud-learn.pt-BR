@@ -19,6 +19,6 @@ Todos precisam [preencher formulários](https://www.adobe.com/br/acrobat/online/
 
 ## Dica #4 - Trabalhar com formulários e assinaturas (7:03)
 
->[!VIDEO](https://video.tv.adobe.com/v/34512?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509611?captions=por_br&quality=12&learn=on&hidetitle=true)
 
 [Acesse Dica #5 - Digitalizar e editar em dispositivos móveis](scan-and-edit-on-mobile.md)

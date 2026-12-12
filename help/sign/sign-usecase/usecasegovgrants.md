@@ -16,7 +16,7 @@ ht-degree: 0%
 
 Ofereça assistência rápida às empresas, fornecendo acesso de autoatendimento a formulários de solicitação de concessão, empréstimo e diferimento de impostos. Saiba como criar um formulário da Web online que pode ser concluído **e** assinado sem impressão ou envio por email.
 
->[!VIDEO](https://video.tv.adobe.com/v/33810?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509588?captions=por_br&quality=12&learn=on&hidetitle=true)
 
 Selecione para fazer download ou abrir uma receita de PDF passo a passo para concessões e empréstimos comerciais.
 
